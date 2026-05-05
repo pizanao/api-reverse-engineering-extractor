@@ -1,7 +1,11 @@
-from dataclasses import dataclass
 import os
+from dataclasses import dataclass
+
 from dotenv import load_dotenv
+
 load_dotenv()
+
+
 @dataclass(frozen=True)
 class Settings:
     api_base_url: str = os.getenv('API_BASE_URL', 'http://127.0.0.1:8000')

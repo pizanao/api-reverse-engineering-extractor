@@ -2,7 +2,8 @@
 
 # :biohazard: API Reverse-Engineering Data Extractor
 
-**Project for extracting structured datasets from JSON endpoints discovered via browser DevTools. It includes token handling, sessions, pagination, retries, schema-drift detection, validation, JSON/CSV exports and a safe demo API.**
+**Project for extracting structured datasets from JSON endpoints discovered via browser DevTools. It includes token
+handling, sessions, pagination, retries, schema-drift detection, validation, JSON/CSV exports and a safe demo API.**
 
 [![Selenium](https://img.shields.io/badge/Selenium-4.20-0C4B33?style=flat-square&logo=selenium)](https://djangoproject.com)
 [![Playwright](https://img.shields.io/badge/E2E-Playwright-45BA4B?style=flat-square&logo=playwright)](https://playwright.dev)

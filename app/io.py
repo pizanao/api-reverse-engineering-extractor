@@ -1,5 +1,7 @@
-import csv, json
+import csv
+import json
 from pathlib import Path
+
 from pydantic import BaseModel
 
 

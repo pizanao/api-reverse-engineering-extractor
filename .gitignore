@@ -7,3 +7,9 @@ output/
 playwright/node_modules/
 playwright/test-results/
 playwright/playwright-report/
+/.idea/inspectionProfiles/profiles_settings.xml
+/.idea/.gitignore
+/.idea/api-reverse-engineering-extractor.iml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/vcs.xml

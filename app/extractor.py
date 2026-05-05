@@ -1,10 +1,13 @@
-import time, requests
+import requests
+import time
+
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
-from app.config import Settings
-from app.models import ApiRecord, TokenResponse
+
 from app.code_agent import CodeAgent
+from app.config import Settings
 from app.io import ensure_dir, dump_json, dump_csv
+from app.models import ApiRecord, TokenResponse
 
 
 def session_factory():
